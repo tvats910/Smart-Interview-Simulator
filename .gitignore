@@ -1,0 +1,13 @@
+node_modules/
+build/
+
+.env
+
+__pycache__/
+*.pyc
+
+*.wav
+*.mp3
+
+.DS_Store
+Thumbs.db
